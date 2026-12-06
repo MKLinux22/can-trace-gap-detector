@@ -1,0 +1,10 @@
+[Unit]
+Description=Find gaps in new CAN traces (ASC)
+
+[Service]
+Type=oneshot
+User=can
+Environment=INCOMING=/srv/can-traces/incoming
+Environment=DONE=/srv/can-traces/done
+Environment=THRESHOLD=0.5
+ExecStart=/opt/can-trace-gap-detector/examples/process_incoming.sh

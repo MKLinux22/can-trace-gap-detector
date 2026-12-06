@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch for new CAN traces
+
+[Path]
+DirectoryNotEmpty=/srv/can-traces/incoming
+
+[Install]
+WantedBy=multi-user.target
